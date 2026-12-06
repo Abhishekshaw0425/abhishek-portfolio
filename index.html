@@ -4,8 +4,8 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="color-scheme" content="light dark">
-<meta name="theme-color" content="#f7f5f0" media="(prefers-color-scheme: light)">
-<meta name="theme-color" content="#0e1422" media="(prefers-color-scheme: dark)">
+<meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#0b0c0f" media="(prefers-color-scheme: dark)">
 <title>Abhishek Kumar — Microsoft 365 &amp; Intune Administrator</title>
 <meta name="description" content="Abhishek Kumar — Microsoft 365 and Intune Administrator (Entra ID, Exchange Online, Intune, Okta) based in Gurugram and open to relocating to Pune.">
 <meta property="og:title" content="Abhishek Kumar — Microsoft 365 &amp; Intune Administrator">
@@ -13,255 +13,232 @@
 <style>
 :root{
   color-scheme:light dark;
-  --bg:#f7f5f0;--paper:#ffffff;--ink:#14213d;--muted:#5b6578;--text:#2b3550;--line:#e4dfd3;
-  --accent:#0f766e;--accent-ink:#ffffff;--soft:#e8f3f1;--head:#14213d;
-  --nav:rgba(247,245,240,.92);--alt:#ffffff;--card:#ffffff;--tile:#f7f5f0;
-  --tag-bg:#ffffff;--tag-line:#e4dfd3;--tag-ink:#14213d;
-  --hero-card:#ffffff;--shadow:0 18px 40px -24px rgba(20,33,61,.35);
-  --hl-bg:#14213d;--hl-line:#14213d;--hl-ink:#ffffff;--hl-muted:#cbd5e8;
-  --ct-bg:#14213d;--ct-line:#14213d;--ct-ink:#ffffff;--ct-muted:#cbd5e8;--ct-accent:#7ee0d5;
-  --btn-bg:#14213d;--btn-ink:#ffffff;--btn-line:#14213d;--btn-hover-bg:#14213d;--btn-hover-ink:#ffffff;
-  --max:1080px
+  --bg:#ffffff;--ink:#111111;--muted:#6b7280;--line:#ececec;--card:#fafafa;--chip:#f3f4f6;--chip-ink:#111111;
+  --accent:#0a84ff;--accent-soft:#e8f3ff;--nav:rgba(255,255,255,.85);
+  --t1:linear-gradient(135deg,#dbeafe,#eff6ff);--t2:linear-gradient(135deg,#fde7f3,#fff1f7);--t3:linear-gradient(135deg,#dcfce7,#f0fdf4);
+  --t4:linear-gradient(135deg,#fef3c7,#fffbeb);--t5:linear-gradient(135deg,#e0e7ff,#eef2ff);--t6:linear-gradient(135deg,#ccfbf1,#f0fdfa);
+  --shadow:0 1px 2px rgba(0,0,0,.04),0 12px 32px -16px rgba(0,0,0,.18);
+  --max:1120px
 }
 @media (prefers-color-scheme:dark){:root{
-  --bg:#0e1422;--paper:#151d30;--ink:#eef2fa;--muted:#9fb0c8;--text:#c4cfe2;--line:#26324a;
-  --accent:#5eead4;--accent-ink:#06201c;--soft:rgba(94,234,212,.12);--head:#cfe3ff;
-  --nav:rgba(14,20,34,.9);--alt:#0b111e;--card:#151d30;--tile:#121a2b;
-  --tag-bg:#1a2540;--tag-line:#2c3b5c;--tag-ink:#d6e0f2;
-  --hero-card:linear-gradient(145deg,#18233b,#121a2c);--shadow:0 24px 50px -28px rgba(0,0,0,.8);
-  --hl-bg:linear-gradient(135deg,#0f3a40,#151d30);--hl-line:#1f4b52;--hl-ink:#ffffff;--hl-muted:#cbd5e8;
-  --ct-bg:radial-gradient(ellipse at 85% 40%,rgba(94,234,212,.14),transparent 45%),#0a101c;--ct-line:#26324a;--ct-ink:#ffffff;--ct-muted:#cbd5e8;--ct-accent:#5eead4;
-  --btn-bg:#5eead4;--btn-ink:#06201c;--btn-line:#eef2fa;--btn-hover-bg:#eef2fa;--btn-hover-ink:#0e1422
+  --bg:#0b0c0f;--ink:#f4f5f7;--muted:#9aa3b2;--line:#1f232b;--card:#12151b;--chip:#1a1e27;--chip-ink:#f4f5f7;
+  --accent:#4da3ff;--accent-soft:rgba(77,163,255,.14);--nav:rgba(11,12,15,.85);
+  --t1:linear-gradient(135deg,#17294a,#0f1a30);--t2:linear-gradient(135deg,#3a1a2f,#241220);--t3:linear-gradient(135deg,#12331f,#0c2016);
+  --t4:linear-gradient(135deg,#3a2f12,#251e0c);--t5:linear-gradient(135deg,#1c2250,#121739);--t6:linear-gradient(135deg,#0f3b36,#0a2623);
+  --shadow:0 1px 2px rgba(0,0,0,.4),0 14px 36px -18px rgba(0,0,0,.8)
 }}
 *{box-sizing:border-box}
-html{scroll-behavior:smooth;scroll-padding-top:80px}
-body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.7 system-ui,-apple-system,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;-webkit-font-smoothing:antialiased}
-a{color:inherit}
+html{scroll-behavior:smooth;scroll-padding-top:84px}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.65 Inter,system-ui,-apple-system,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;-webkit-font-smoothing:antialiased}
+a{color:inherit;text-decoration:none}
 .wrap{width:min(var(--max),calc(100% - 40px));margin:0 auto}
-h1,h2,h3{font-family:Georgia,"Times New Roman",serif;line-height:1.15;margin:0}
-.nav{position:sticky;top:0;z-index:20;background:var(--nav);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
-.nav .wrap{display:flex;align-items:center;justify-content:space-between;height:64px}
-.brand{font-family:Georgia,serif;font-weight:700;font-size:19px;text-decoration:none;letter-spacing:.01em}
-.brand i{font-style:normal;color:var(--accent)}
-.menu{display:flex;gap:26px;font-size:14px}
-.menu a{text-decoration:none;color:var(--muted);padding:4px 0;border-bottom:2px solid transparent}
-.menu a:hover{color:var(--ink);border-color:var(--accent)}
+.nav{position:sticky;top:0;z-index:30;background:var(--nav);backdrop-filter:blur(14px);border-bottom:1px solid var(--line)}
+.nav .wrap{display:flex;align-items:center;justify-content:space-between;height:68px}
+.logo{font-weight:700;font-size:18px;letter-spacing:-.01em}
+.menu{display:flex;gap:6px;font-size:15px}
+.menu a{padding:8px 14px;border-radius:999px;color:var(--muted);transition:background .15s,color .15s}
+.menu a:hover{background:var(--chip);color:var(--ink)}
+.say{padding:9px 18px;border-radius:999px;background:var(--ink);color:var(--bg);font-size:14px;font-weight:600}
 .hero{padding:72px 0 56px}
-.hero .wrap{display:grid;grid-template-columns:1.25fr .75fr;gap:48px;align-items:center}
-.eyebrow{display:inline-block;font-size:13px;font-weight:600;color:var(--accent);background:var(--soft);padding:6px 12px;border-radius:999px;margin-bottom:20px}
-.hero h1{font-size:clamp(40px,6vw,64px);letter-spacing:-.02em;margin-bottom:14px}
-.role{font-size:clamp(19px,2.4vw,24px);color:var(--head);font-family:Georgia,serif;font-style:italic;margin:0 0 18px}
-.lead{font-size:18px;color:var(--muted);max-width:620px;margin:0 0 28px}
-.cta{display:flex;flex-wrap:wrap;gap:12px}
-.btn{display:inline-block;padding:12px 22px;border-radius:10px;font-weight:600;font-size:15px;text-decoration:none;border:1.5px solid var(--btn-line);color:var(--ink);transition:transform .15s,background .15s,color .15s}
-.btn.primary{background:var(--btn-bg);color:var(--btn-ink);border-color:var(--btn-bg)}
+.hero h1{font-size:clamp(30px,4.4vw,48px);line-height:1.15;letter-spacing:-.03em;font-weight:650;margin:0 0 14px}
+.intro{font-size:clamp(17px,2vw,21px);line-height:1.6;color:var(--muted);max-width:640px;margin:0}
+.intro b{color:var(--ink);font-weight:600}
+.at{display:flex;flex-wrap:wrap;align-items:center;gap:10px 14px;margin-top:22px;font-size:14px;color:var(--muted)}
+.at .lg{display:inline-flex;align-items:center;justify-content:center;height:38px;padding:0 12px;border-radius:10px;background:#fff;border:1px solid var(--line)}
+.at .lg.dark{background:#000;border-color:#000}
+.at .lg img{height:22px;width:auto;display:block}
+.pill{display:inline-flex;align-items:center;gap:8px;vertical-align:middle;padding:.06em .5em;border-radius:999px;background:var(--chip);color:var(--chip-ink);font-size:.62em;font-weight:600;letter-spacing:-.01em;line-height:1.5;white-space:nowrap;transform:translateY(-.08em)}
+.hero-meta{display:flex;flex-wrap:wrap;gap:12px;margin-top:28px;align-items:center}
+.btn{display:inline-flex;align-items:center;gap:8px;padding:13px 22px;border-radius:999px;font-weight:600;font-size:15px;border:1.5px solid var(--ink);transition:transform .15s,background .15s,color .15s}
+.btn.primary{background:var(--ink);color:var(--bg)}
+.btn:not(.primary):hover{background:var(--ink);color:var(--bg)}
 .btn:hover{transform:translateY(-2px)}
-.btn:not(.primary):hover{background:var(--btn-hover-bg);color:var(--btn-hover-ink)}
-.card-id{background:var(--hero-card);border:1px solid var(--line);border-radius:18px;padding:26px;box-shadow:var(--shadow)}
-.card-id dl{margin:0;display:grid;gap:16px}
-.card-id dt{font-size:11px;letter-spacing:.14em;text-transform:uppercase;color:var(--muted);font-weight:700}
-.card-id dd{margin:2px 0 0;font-weight:600}
-.card-id .dot{display:inline-block;width:9px;height:9px;border-radius:50%;background:#22c55e;margin-right:8px;box-shadow:0 0 0 4px rgba(34,197,94,.18)}
-section{padding:68px 0}
-section.alt{background:var(--alt);border-block:1px solid var(--line)}
-.kicker{font-size:12px;font-weight:700;letter-spacing:.16em;text-transform:uppercase;color:var(--accent);margin-bottom:8px}
-h2{font-size:clamp(28px,4vw,38px);margin-bottom:12px}
-.sub{color:var(--muted);max-width:680px;margin:0 0 34px}
-.about{display:grid;grid-template-columns:1.2fr .8fr;gap:40px}
-.about p{margin:0 0 14px;color:var(--text)}
-.values{display:grid;gap:12px;align-content:start}
-.value{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:16px 18px}
-.value b{display:block;font-family:Georgia,serif;font-size:17px}
-.value span{color:var(--muted);font-size:14px}
-.skills{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
-.skill{background:var(--tile);border:1px solid var(--line);border-radius:16px;padding:22px}
-.skill h3{font-size:18px;margin-bottom:12px}
-.tags{display:flex;flex-wrap:wrap;gap:8px}
-.tags span{font-size:13px;padding:5px 11px;border-radius:999px;background:var(--tag-bg);border:1px solid var(--tag-line);color:var(--tag-ink)}
-.jobs{display:grid;gap:20px}
-.job{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:28px}
-.job-top{display:flex;flex-wrap:wrap;justify-content:space-between;gap:6px 20px;margin-bottom:10px}
-.job h3{font-size:21px}
-.job .co{color:var(--accent);font-weight:600;font-size:15px}
-.job time{color:var(--muted);font-size:14px;font-weight:600}
-.job .note{font-size:14px;color:var(--muted);font-style:italic;margin:0 0 10px}
-.job ul{margin:0;padding-left:20px;color:var(--text)}
-.job li{margin:6px 0}
-.highlight{margin-top:20px;background:var(--hl-bg);border:1px solid var(--hl-line);color:var(--hl-ink);border-radius:18px;padding:28px}
-.highlight h3{font-size:21px;margin-bottom:8px}
-.highlight p{margin:0 0 14px;color:var(--hl-muted)}
-.highlight .tags span{background:rgba(255,255,255,.08);border-color:rgba(255,255,255,.2);color:#fff}
-.grid2{display:grid;grid-template-columns:1fr 1fr;gap:20px}
-.box{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:26px}
-.box h3{font-size:20px;margin-bottom:14px}
-.row{padding:12px 0;border-top:1px solid var(--line)}
-.row:first-of-type{border-top:0;padding-top:0}
-.row b{display:block}
-.row span{color:var(--muted);font-size:14px}
-.pd{margin:20px 0 0;color:var(--text);font-size:15px}
-.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
-.step{background:var(--tile);border:1px solid var(--line);border-radius:16px;padding:22px}
-.step small{font-weight:700;letter-spacing:.14em;color:var(--accent);font-size:11px}
-.step h3{font-size:19px;margin:8px 0}
-.step p{margin:0;color:var(--muted);font-size:15px}
-.contact{background:var(--ct-bg);color:var(--ct-ink);border-top:1px solid var(--ct-line)}
-.contact h2{color:var(--ct-ink)}
-.contact .kicker{color:var(--ct-accent)}
-.contact p{color:var(--ct-muted);max-width:600px}
-.contact .btn{border-color:#fff;color:#fff}
-.contact .btn.primary{background:var(--btn-bg);color:var(--btn-ink);border-color:var(--btn-bg)}
-.contact .btn:not(.primary):hover{background:#fff;color:#0e1422}
-@media (prefers-color-scheme:light){.contact .btn.primary{background:#fff;color:#14213d;border-color:#fff}}
-footer{padding:26px 0;color:var(--muted);font-size:14px;text-align:center}
-@media(max-width:860px){.hero .wrap,.about,.grid2{grid-template-columns:1fr}.skills,.steps{grid-template-columns:1fr}.menu{display:none}.hero{padding-top:44px}}
+section{padding:72px 0}
+.eyebrow{font-size:14px;font-weight:600;color:var(--accent);margin-bottom:10px}
+h2{font-size:clamp(28px,4vw,44px);letter-spacing:-.03em;line-height:1.1;margin:0 0 14px;font-weight:650}
+.lede{color:var(--muted);max-width:640px;margin:0 0 32px}
+.filters{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 28px}
+.filters button{font:inherit;font-size:14px;font-weight:600;padding:8px 16px;border-radius:999px;border:1px solid var(--line);background:transparent;color:var(--muted);cursor:pointer;transition:all .15s}
+.filters button:hover{color:var(--ink);border-color:var(--ink)}
+.filters button.on{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.grid{display:grid;grid-template-columns:repeat(2,1fr);gap:24px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:24px;overflow:hidden;transition:transform .2s,box-shadow .2s}
+.card:hover{transform:translateY(-4px);box-shadow:var(--shadow)}
+.card[hidden]{display:none}
+.thumb{height:190px;display:grid;place-items:center;font-size:60px}
+.card:nth-child(1) .thumb{background:var(--t1)}.card:nth-child(2) .thumb{background:var(--t2)}.card:nth-child(3) .thumb{background:var(--t3)}
+.card:nth-child(4) .thumb{background:var(--t4)}.card:nth-child(5) .thumb{background:var(--t5)}.card:nth-child(6) .thumb{background:var(--t6)}
+.card .body{padding:24px 26px 26px}
+.tag{display:inline-block;font-size:12px;font-weight:700;letter-spacing:.04em;color:var(--accent);background:var(--accent-soft);padding:4px 10px;border-radius:999px;margin-bottom:12px}
+.card h3{font-size:22px;letter-spacing:-.02em;line-height:1.25;margin:0 0 8px;font-weight:650}
+.card p{margin:0 0 14px;color:var(--muted);font-size:15.5px}
+.card .stack{font-size:13px;color:var(--muted);border-top:1px solid var(--line);padding-top:12px}
+.jobs{display:grid;border-top:1px solid var(--line)}
+.job{display:grid;grid-template-columns:160px 1fr;gap:32px;padding:36px 0;border-bottom:1px solid var(--line)}
+.logo-tile{display:flex;align-items:center;justify-content:center;width:112px;height:44px;border-radius:12px;background:#fff;border:1px solid var(--line);padding:6px 10px;margin-bottom:12px}
+.logo-tile.dark{background:#000;border-color:#000}
+.logo-tile img{max-width:100%;max-height:100%;object-fit:contain;display:block}
+.when{color:var(--muted);font-size:15px}
+.when b{display:block;color:var(--ink);font-size:16px;margin-bottom:2px}
+.job h3{font-size:22px;letter-spacing:-.02em;margin:0 0 4px;font-weight:650}
+.job .co{color:var(--accent);font-weight:600;font-size:15px;margin-bottom:12px}
+.job ul{margin:0;padding-left:20px;color:var(--muted)}
+.job li{margin:8px 0}
+.job li::marker{color:var(--accent)}
+.skillgrid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.skill{border:1px solid var(--line);border-radius:20px;padding:24px;background:var(--card)}
+.skill h3{font-size:17px;margin:0 0 14px;font-weight:650}
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.chips span{font-size:13.5px;padding:6px 12px;border-radius:999px;background:var(--chip);color:var(--chip-ink)}
+.about{display:grid;grid-template-columns:1.1fr .9fr;gap:56px;align-items:start}
+.about p{color:var(--muted);margin:0 0 16px}
+.about p:first-of-type{color:var(--ink);font-size:21px;line-height:1.5;letter-spacing:-.01em}
+.creds{display:grid;gap:14px}
+.cred{border:1px solid var(--line);border-radius:18px;padding:18px 20px;background:var(--card)}
+.cred b{display:block;font-size:16px}
+.cred span{color:var(--muted);font-size:14.5px}
+.cred small{display:block;color:var(--accent);font-weight:700;font-size:11px;letter-spacing:.1em;text-transform:uppercase;margin-bottom:4px}
+.contact{padding:96px 0 72px}
+.cbox{background:var(--ink);color:var(--bg);border-radius:32px;padding:clamp(36px,6vw,72px)}
+.cbox h2{color:var(--bg);font-size:clamp(34px,6vw,64px);margin-bottom:14px}
+.cbox p{opacity:.75;max-width:560px;margin:0 0 30px}
+.cbox .btn{border-color:var(--bg);color:var(--bg)}
+.cbox .btn.primary{background:var(--bg);color:var(--ink)}
+.cbox .btn:not(.primary):hover{background:var(--bg);color:var(--ink)}
+.row{display:flex;flex-wrap:wrap;gap:12px}
+footer{padding:32px 0 48px;color:var(--muted);font-size:14px;border-top:1px solid var(--line)}
+footer .wrap{display:grid;gap:6px}
+footer a{text-decoration:underline;text-underline-offset:3px;color:var(--ink)}
+footer small{font-size:12.5px;opacity:.85}
+@media(max-width:900px){.menu{display:none}.grid,.skillgrid,.about{grid-template-columns:1fr}.job{grid-template-columns:1fr;gap:10px}.hero{padding-top:48px}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
 </style>
 </head>
 <body id="top">
 <header class="nav"><div class="wrap">
-  <a class="brand" href="#top">Abhishek <i>Kumar</i></a>
-  <nav class="menu" aria-label="Main">
-    <a href="#about">About</a><a href="#skills">Skills</a><a href="#experience">Experience</a><a href="#learning">Credentials</a><a href="#approach">Approach</a><a href="#contact">Contact</a>
-  </nav>
+  <a class="logo" href="#top">Abhishek Kumar</a>
+  <nav class="menu" aria-label="Main"><a href="#top">Home</a><a href="#work">Work</a><a href="#experience">Experience</a><a href="#about">About</a><a href="#contact">Contact</a></nav>
+  <a class="say" href="mailto:abhishekkumar0425@outlook.com">Say hello</a>
 </div></header>
 
 <main>
 <section class="hero"><div class="wrap">
-  <div>
-    <span class="eyebrow">Gurugram · Open to relocate to Pune</span>
-    <h1>Abhishek Kumar</h1>
-    <p class="role">Microsoft 365 &amp; Intune Administrator</p>
-    <p class="lead">Nearly four years keeping global teams productive and secure: Microsoft 365, Entra ID, Intune and everyday troubleshooting, with a habit of explaining fixes in plain language.</p>
-    <div class="cta">
-      <a class="btn primary" href="mailto:abhishekkumar0425@outlook.com">Email me</a>
-      <a class="btn" href="https://www.linkedin.com/in/iamabhishekkumar0425" target="_blank" rel="noopener">LinkedIn</a>
-      <a class="btn" href="https://github.com/Abhishekshaw0425" target="_blank" rel="noopener">GitHub</a>
-    </div>
-  </div>
-  <aside class="card-id" aria-label="At a glance">
-    <dl>
-      <div><dt>Currently</dt><dd><span class="dot"></span>Technical Support Associate, Advatix</dd></div>
-      <div><dt>Focus</dt><dd>Microsoft 365 · Intune · Entra ID</dd></div>
-      <div><dt>Supports users in</dt><dd>APAC · EMEA · North America</dd></div>
-      <div><dt>Certified</dt><dd>Microsoft Azure Fundamentals (AZ-900)</dd></div>
-    </dl>
-  </aside>
-</div></section>
-
-<section id="about"><div class="wrap">
-  <div class="kicker">About</div>
-  <h2>Tech is my thing. Helping is my nature.</h2>
-  <p class="sub">I enjoy understanding how things work, finding the cause of an issue and getting people back on track.</p>
-  <div class="about">
-    <div>
-      <p>My day-to-day is administering Microsoft 365 and Entra ID for enterprise users, managing devices through Intune and Workspace ONE, and handling incidents in ServiceNow under ITIL.</p>
-      <p>The best part of IT support is the human side: helping someone who is stuck, being patient with questions and explaining a fix so it makes sense. People should feel comfortable asking for help, never embarrassed by it.</p>
-      <p>Outside the ticket queue I experiment with AI tools, automation and scripting, home-lab ideas, and practical everyday tech.</p>
-    </div>
-    <div class="values">
-      <div class="value"><b>Curiosity</b><span>Always experimenting and learning.</span></div>
-      <div class="value"><b>Empathy</b><span>Listen first, then fix.</span></div>
-      <div class="value"><b>Problem-solving</b><span>Trace it, test it, document it.</span></div>
-    </div>
-  </div>
-</div></section>
-
-<section id="skills" class="alt"><div class="wrap">
-  <div class="kicker">Skills</div>
-  <h2>What I work with</h2>
-  <p class="sub">The tools and platforms I use every day.</p>
-  <div class="skills">
-    <div class="skill"><h3>Microsoft 365</h3><div class="tags"><span>Admin Center</span><span>Exchange Online</span><span>Teams</span><span>Outlook</span><span>OneDrive</span><span>License management</span></div></div>
-    <div class="skill"><h3>Identity &amp; Access</h3><div class="tags"><span>Microsoft Entra ID</span><span>Active Directory</span><span>Okta</span><span>MFA</span><span>YubiKey</span><span>Security groups</span></div></div>
-    <div class="skill"><h3>Endpoint Management</h3><div class="tags"><span>Microsoft Intune</span><span>Workspace ONE</span><span>Compliance policies</span><span>App deployment</span><span>BitLocker</span><span>Windows LAPS</span><span>Windows · macOS · iOS · Android</span></div></div>
-    <div class="skill"><h3>Service Management</h3><div class="tags"><span>ServiceNow</span><span>ITIL</span><span>Incident management</span><span>SLA management</span><span>Knowledge base</span></div></div>
-    <div class="skill"><h3>Networking &amp; Remote</h3><div class="tags"><span>DNS</span><span>DHCP</span><span>TCP/IP</span><span>VPN (Cato)</span><span>Zoho Assist</span></div></div>
-    <div class="skill"><h3>Monitoring (basics)</h3><div class="tags"><span>Nagios</span><span>PRTG</span><span>Alert escalation</span></div></div>
-  </div>
-</div></section>
-
-<section id="experience"><div class="wrap">
-  <div class="kicker">Experience</div>
-  <h2>Where I've worked</h2>
-  <p class="sub">Three roles supporting enterprise users, from desktop support to global service desk to Microsoft 365 and Intune administration.</p>
-  <div class="jobs">
-    <article class="job">
-      <div class="job-top"><div><h3>Technical Support Associate (Microsoft 365 &amp; Intune)</h3><div class="co">Advatix APAC Logistics Pvt. Ltd., India</div></div><time>Jul 2025 – Present</time></div>
-      <ul>
-        <li>Administer Microsoft 365 services (Exchange Online, Teams, Outlook, OneDrive) for 500+ global users across APAC, EMEA, and North America, resolving mailbox, collaboration, and file-access issues within SLA.</li>
-        <li>Manage the full user lifecycle in Microsoft Entra ID and Active Directory: account creation, M365 license assignment, security-group and access management, password resets, and offboarding.</li>
-        <li>Configure and support Microsoft Intune: device enrollment, compliance policies, and application deployment across Windows, macOS, iOS, and Android; troubleshoot enrollment and compliance failures.</li>
-        <li>Strengthen identity and endpoint security through MFA, Okta, YubiKey registration, BitLocker recovery, and Windows LAPS support.</li>
-        <li>Track incidents and requests in ServiceNow, maintain knowledge articles for recurring issues, and provide remote and VPN (Cato, Zoho Assist) support.</li>
-        <li>Created and presented a helpdesk training walkthrough covering ticket handling, onboarding, software requests, monitoring basics (Nagios, PRTG), alert escalation, and documentation.</li>
-      </ul>
-    </article>
-    <article class="job">
-      <div class="job-top"><div><h3>Global Service Desk Engineer (EUC)</h3><div class="co">Quess Corp Pvt. Ltd. (Client: Genpact), Gurugram, India</div></div><time>Aug 2023 – Dec 2024</time></div>
-      <p class="note">Managed as a contractual employee deployed at Genpact’s Global Service Desk. (Payroll company: Quess Corp Limited).</p>
-      <ul>
-        <li>Delivered global service desk support by phone, chat, email, and remote session across multiple regions, resolving incidents and requests in ServiceNow within SLA under ITIL.</li>
-        <li>Handled user provisioning, password resets, account unlocks, and security-group changes in Entra ID and Active Directory.</li>
-        <li>Supported Okta/MFA account recovery and Workspace ONE device enrollment and recovery, plus Exchange Online, Teams, Outlook, and OneDrive issues.</li>
-      </ul>
-    </article>
-    <article class="job">
-      <div class="job-top"><div><h3>Desktop Support Engineer</h3><div class="co">Impact Infotech (Client: Comviva Technologies Ltd.), Gurugram, India</div></div><time>Jul 2022 – Jul 2023</time></div>
-      <p class="note">Deployed on-site at Comviva Technologies Ltd. on a contract basis via payroll of Impact Infotech Pvt. Ltd.</p>
-      <ul>
-        <li>Installed, configured, and maintained Windows desktops, laptops, printers, and business applications.</li>
-        <li>Diagnosed and resolved hardware, OS, VPN, email, and network issues; prepared devices and accounts for new-hire onboarding following ITIL practices.</li>
-      </ul>
-    </article>
-  </div>
-  <div class="highlight">
-    <h3>Helpdesk training &amp; knowledge sharing</h3>
-    <p>I enjoy sharing knowledge, not just solving the problem in front of me. My helpdesk walkthrough covers ticket workflow, onboarding, software requests, monitoring basics, alert escalation and documentation.</p>
-    <div class="tags"><span>Ticket workflows</span><span>Nagios &amp; PRTG</span><span>Monitoring</span><span>Knowledge transfer</span></div>
-  </div>
-</div></section>
-
-<section id="learning" class="alt"><div class="wrap">
-  <div class="kicker">Credentials</div>
-  <h2>Certifications &amp; education</h2>
-  <p class="sub">Always learning. Next up: deeper Intune and endpoint security.</p>
-  <div class="grid2">
-    <div class="box">
-      <h3>Certifications</h3>
-      <div class="row"><b>Microsoft Certified: Azure Fundamentals (AZ-900)</b><span>Microsoft · Issued May 2023</span></div>
-      <div class="row"><b>ITIL Introduction</b><span>Simplilearn · Issued Feb 2025</span></div>
-    </div>
-    <div class="box">
-      <h3>Education</h3>
-      <div class="row"><b>Bachelor of Computer Applications (BCA)</b><span>Tilak Maharashtra Vidyapeeth, Pune, India · 2018 – 2021</span></div>
-      <div class="row"><b>Cloud Computing Professional Certification</b><span>Jetking Gurugram Learning Centre, India · 2021 – 2022</span></div>
-    </div>
-  </div>
-  <p class="pd"><b>Professional Development (Jan – Jun 2025):</b> Full-time lab-based study of Microsoft 365, Intune, Entra ID, and endpoint security; completed ITIL Introduction (Simplilearn, Feb 2025) and the MD-102 Endpoint Administrator course (LinkedIn Learning, Mar 2025). The MD-102 course is training, not the Microsoft exam.</p>
-</div></section>
-
-<section id="approach"><div class="wrap">
-  <div class="kicker">My approach</div>
-  <h2>Good support is human first.</h2>
-  <p class="sub">How I try to show up, whether it's a tricky technical issue or a simple question.</p>
-  <div class="steps">
-    <div class="step"><small>01 · LISTEN</small><h3>Understand before fixing</h3><p>I ask questions and learn what the person is actually experiencing instead of jumping to assumptions.</p></div>
-    <div class="step"><small>02 · FIGURE IT OUT</small><h3>Stay curious</h3><p>I trace issues, test possible causes and learn what's happening behind the scenes. If I don't know yet, I find out.</p></div>
-    <div class="step"><small>03 · SHARE</small><h3>Make tech less intimidating</h3><p>I explain without jargon, document useful fixes and share what I learn so next time is easier.</p></div>
-  </div>
-</div></section>
-
-<section id="contact" class="contact"><div class="wrap">
-  <div class="kicker">Contact</div>
-  <h2>Let's talk tech.</h2>
-  <p>Looking for a Microsoft 365 or Intune Administrator role. Based in Gurugram and open to relocating to Pune.</p>
-  <div class="cta" style="margin-top:20px">
-    <a class="btn primary" href="mailto:abhishekkumar0425@outlook.com">abhishekkumar0425@outlook.com</a>
+  <h1>Hi! I'm Abhishek <span class="pill">👋🏻</span></h1>
+  <p class="intro"><b>Microsoft 365 &amp; Intune Administrator</b> with nearly 4 years of experience, keeping global teams productive and secure.</p>
+  <div class="at"><span>Now</span><span class="lg"><img src="logo-advatix.png" alt="Advatix"></span><span>Before</span><span class="lg dark"><img src="logo-genpact.png" alt="Genpact"></span><span class="lg"><img src="logo-comviva.png" alt="Comviva"></span></div>
+  <div class="hero-meta">
+    <span class="pill" style="font-size:15px">📍 Gurugram · open to relocate to Pune</span>
+    <a class="btn primary" href="#work">See my work ↓</a>
     <a class="btn" href="https://www.linkedin.com/in/iamabhishekkumar0425" target="_blank" rel="noopener">LinkedIn</a>
     <a class="btn" href="https://github.com/Abhishekshaw0425" target="_blank" rel="noopener">GitHub</a>
   </div>
 </div></section>
+
+<section id="work"><div class="wrap">
+  <div class="eyebrow">Selected work</div>
+  <h2>What I work on</h2>
+  <p class="lede">The everyday work behind a smooth workplace: accounts, devices, tickets and the people on the other end of them.</p>
+  <div class="filters" role="tablist" aria-label="Filter work">
+    <button class="on" data-f="all">All</button><button data-f="m365">Microsoft 365</button><button data-f="identity">Identity</button><button data-f="endpoint">Endpoints</button><button data-f="service">Service</button><button data-f="learning">Learning</button>
+  </div>
+  <div class="grid">
+    <article class="card" data-c="m365"><div class="thumb">📧</div><div class="body"><span class="tag">Microsoft 365</span><h3>Microsoft 365 for 500+ global users</h3><p>Keeping mail, Teams, OneDrive and access working for people in APAC, EMEA and North America.</p><div class="stack">Exchange Online · Teams · Outlook · OneDrive</div></div></article>
+    <article class="card" data-c="identity"><div class="thumb">🔐</div><div class="body"><span class="tag">Identity &amp; Access</span><h3>Accounts, licences and sign-in</h3><p>Setting people up and offboarding them cleanly, with MFA and secure sign-in along the way.</p><div class="stack">Entra ID · Active Directory · Okta · MFA · YubiKey</div></div></article>
+    <article class="card" data-c="endpoint"><div class="thumb">💻</div><div class="body"><span class="tag">Endpoint Management</span><h3>Devices that stay secure and compliant</h3><p>Enrolling and managing laptops and phones across Windows, Mac, iOS and Android.</p><div class="stack">Intune · Workspace ONE · BitLocker · Windows LAPS</div></div></article>
+    <article class="card" data-c="service"><div class="thumb">🎫</div><div class="body"><span class="tag">Service Management</span><h3>Tickets closed within SLA</h3><p>Working incidents and requests in ServiceNow, and writing short guides for the issues that keep coming back.</p><div class="stack">ServiceNow · ITIL · Cato VPN · Zoho Assist</div></div></article>
+    <article class="card" data-c="service"><div class="thumb">🎓</div><div class="body"><span class="tag">Knowledge sharing</span><h3>Helpdesk training walkthrough</h3><p>A simple walkthrough on ticket handling, onboarding, software requests, monitoring basics and escalation.</p><div class="stack">Ticket workflows · Nagios &amp; PRTG (basics)</div></div></article>
+    <article class="card" data-c="learning"><div class="thumb">📚</div><div class="body"><span class="tag">Learning</span><h3>Always levelling up</h3><p>Lab practice with Microsoft 365, Intune and Entra ID, plus ITIL and an MD-102 course (training, not the exam).</p><div class="stack">AZ-900 · ITIL Introduction · MD-102 course</div></div></article>
+  </div>
+</div></section>
+
+<section id="experience"><div class="wrap">
+  <div class="eyebrow">Experience</div>
+  <h2>Where I've worked</h2>
+  <p class="lede">From desktop support, to a global service desk, to Microsoft 365 and Intune administration.</p>
+  <div class="jobs">
+    <article class="job">
+      <div class="when"><div class="logo-tile"><img src="logo-advatix.png" alt="Advatix logo"></div><b>Jul 2025 – Present</b>India</div>
+      <div><h3>Technical Support Associate (Microsoft 365 &amp; Intune)</h3><div class="co">Advatix</div>
+        <ul>
+          <li>I look after Microsoft 365 for 500+ users across APAC, EMEA and North America: mail, Teams, OneDrive and access problems, fixed within SLA.</li>
+          <li>I manage user accounts, licences and groups in Entra ID and Active Directory, from joining to leaving.</li>
+          <li>I enroll and manage Windows, Mac, iPhone and Android devices in Intune, and handle MFA, Okta, YubiKey, BitLocker and LAPS requests.</li>
+          <li>I log work in ServiceNow, write short guides for repeat issues, and put together a helpdesk training walkthrough.</li>
+        </ul></div>
+    </article>
+    <article class="job">
+      <div class="when"><div class="logo-tile dark"><img src="logo-genpact.png" alt="Genpact logo"></div><b>Aug 2023 – Dec 2024</b>Gurugram, India</div>
+      <div><h3>Global Service Desk Engineer (EUC)</h3><div class="co">Genpact</div>
+        <ul>
+          <li>I helped users around the world by phone, chat, email and remote session, closing tickets in ServiceNow within SLA.</li>
+          <li>I created accounts, reset passwords, unlocked users and changed groups in Entra ID and Active Directory.</li>
+          <li>I supported Okta/MFA recovery, Workspace ONE devices, and Outlook, Teams and OneDrive problems.</li>
+        </ul></div>
+    </article>
+    <article class="job">
+      <div class="when"><div class="logo-tile"><img src="logo-comviva.png" alt="Comviva logo"></div><b>Jul 2022 – Jul 2023</b>Gurugram, India</div>
+      <div><h3>Desktop Support Engineer</h3><div class="co">Comviva Technologies</div>
+        <ul>
+          <li>I set up and looked after Windows desktops, laptops, printers and business apps.</li>
+          <li>I fixed hardware, OS, VPN, email and network problems, and got new joiners' devices and accounts ready.</li>
+        </ul></div>
+    </article>
+  </div>
+</div></section>
+
+<section id="skills"><div class="wrap">
+  <div class="eyebrow">Toolbox</div>
+  <h2>Skills</h2>
+  <p class="lede">The tools and platforms I use every day.</p>
+  <div class="skillgrid">
+    <div class="skill"><h3>Microsoft 365</h3><div class="chips"><span>Admin Center</span><span>Exchange Online</span><span>Teams</span><span>Outlook</span><span>OneDrive</span><span>License management</span></div></div>
+    <div class="skill"><h3>Identity &amp; Access</h3><div class="chips"><span>Microsoft Entra ID</span><span>Active Directory</span><span>Okta</span><span>MFA</span><span>YubiKey</span><span>Security groups</span></div></div>
+    <div class="skill"><h3>Endpoint Management</h3><div class="chips"><span>Microsoft Intune</span><span>Workspace ONE</span><span>Compliance policies</span><span>App deployment</span><span>BitLocker</span><span>Windows LAPS</span><span>Windows · macOS · iOS · Android</span></div></div>
+    <div class="skill"><h3>Service Management</h3><div class="chips"><span>ServiceNow</span><span>ITIL</span><span>Incident management</span><span>SLA management</span><span>Knowledge base</span></div></div>
+    <div class="skill"><h3>Networking &amp; Remote</h3><div class="chips"><span>DNS</span><span>DHCP</span><span>TCP/IP</span><span>VPN (Cato)</span><span>Zoho Assist</span></div></div>
+    <div class="skill"><h3>Monitoring (basics)</h3><div class="chips"><span>Nagios</span><span>PRTG</span><span>Alert escalation</span></div></div>
+  </div>
+</div></section>
+
+<section id="about"><div class="wrap">
+  <div class="eyebrow">About</div>
+  <h2>Tech is my thing. Helping is my nature.</h2>
+  <div class="about">
+    <div>
+      <p>I enjoy understanding how things work, finding the cause of an issue and getting people back on track.</p>
+      <p>My day-to-day is administering Microsoft 365 and Entra ID for enterprise users, managing devices through Intune and Workspace ONE, and handling incidents in ServiceNow under ITIL.</p>
+      <p>The best part of IT support is the human side: helping someone who is stuck, being patient with questions and explaining a fix so it makes sense. People should feel comfortable asking for help, never embarrassed by it.</p>
+      <p>Outside the ticket queue I experiment with AI tools, automation and scripting, home-lab ideas, and practical everyday tech.</p>
+    </div>
+    <div class="creds">
+      <div class="cred"><small>Certification</small><b>Microsoft Certified: Azure Fundamentals (AZ-900)</b><span>Microsoft · Issued May 2023</span></div>
+      <div class="cred"><small>Certification</small><b>ITIL Introduction</b><span>Simplilearn · Issued Feb 2025</span></div>
+      <div class="cred"><small>Education</small><b>Bachelor of Computer Applications (BCA)</b><span>Tilak Maharashtra Vidyapeeth, Pune · 2018 – 2021</span></div>
+      <div class="cred"><small>Education</small><b>Cloud Computing Professional Certification</b><span>Jetking Gurugram Learning Centre · 2021 – 2022</span></div>
+    </div>
+  </div>
+</div></section>
+
+<section id="contact" class="contact"><div class="wrap"><div class="cbox">
+  <h2>Let's talk tech.</h2>
+  <p>Looking for a Microsoft 365 or Intune Administrator role. Based in Gurugram and open to relocating to Pune.</p>
+  <div class="row">
+    <a class="btn primary" href="mailto:abhishekkumar0425@outlook.com">abhishekkumar0425@outlook.com</a>
+    <a class="btn" href="https://www.linkedin.com/in/iamabhishekkumar0425" target="_blank" rel="noopener">LinkedIn</a>
+    <a class="btn" href="https://github.com/Abhishekshaw0425" target="_blank" rel="noopener">GitHub</a>
+  </div>
+</div></div></section>
 </main>
-<footer><div class="wrap">© Abhishek Kumar · Gurugram, India</div></footer>
+<footer><div class="wrap">
+  <span>© Abhishek Kumar · Gurugram, India · Original content and code by Abhishek Kumar.</span>
+  <span>Layout and style inspired by <a href="https://cindyh.me/" target="_blank" rel="noopener">Cindy Huang's portfolio</a>.</span>
+  <small>Company names and logos (Advatix, Genpact, Comviva) belong to their respective owners.</small>
+</div></footer>
+<script>
+document.querySelectorAll('.filters button').forEach(function(b){b.addEventListener('click',function(){
+  document.querySelectorAll('.filters button').forEach(function(x){x.classList.remove('on')});b.classList.add('on');
+  var f=b.dataset.f;document.querySelectorAll('.grid .card').forEach(function(c){c.hidden=!(f==='all'||c.dataset.c===f)});
+});});
+</script>
 </body>
 </html>
